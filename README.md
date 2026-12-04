@@ -13,7 +13,9 @@ K.R. Mangalam University, Gurugram.
 cse103-lab-LAB3/
 +-- README.md # Project documentation (this file)
 +-- CHANGELOG.md # Version history
-+-- main.py # Primary Python script
++-- src/main.py # Primary Python script
++-- tests/test_main.py # Unit test placeholder
++-- docs/setup.md # Setup guide
 +-- .gitignore # Files excluded from Git tracking
 
 ## Skills Demonstrated
@@ -27,9 +29,9 @@ cse103-lab-LAB3/
 
 ## How to Run
 ```bash
-git clone [https://github.com/Abhinav-Pal-3005/cse103-lab-LAB3.git](https://github.com/Abhinav-Pal-3005/cse103-lab-LAB3.git)
+git clone https://github.com/Abhinav-Pal-3005/cse103-lab-LAB3.git
 cd cse103-lab-LAB3
-python3 main.py
+python3 src/main.py
 
 Key Learning Outcomes
 Configured Git identity and initialised local repositories
